@@ -1,0 +1,70 @@
+[2026-12-09 20:25:56] Série dolar (1): 6765 registros
+[2026-12-09 20:26:02] Série euro (21619): 6761 registros
+[2026-12-09 20:26:04] Série selic (11): 6764 registros
+[2026-12-09 20:26:05] Série ipca (433): 322 registros
+[2026-12-09 20:26:05] Extrair: OK - 14.668s - 20612 registros
+[2026-12-09 20:26:05] Transformar: 0 registros nulos ou inválidos removidos, 0 duplicados removidos
+[2026-12-09 20:26:05] Transformar: 324 meses gerados em stage.csv
+[2026-12-09 20:26:05] Transformar: OK - 0.031s - 20612 registros
+[2026-12-09 20:26:05] Carregar: 27 anos em output.csv, 324 meses em indicadores.db
+[2026-12-09 20:26:05] Carregar: OK - 0.006s - 351 registros
+[2026-12-09 20:27:22] Série dolar (1): 6765 registros
+[2026-12-09 20:27:23] Série euro (21619): 6761 registros
+[2026-12-09 20:27:25] Série selic (11): 6764 registros
+[2026-12-09 20:27:26] Série ipca (433): 322 registros
+[2026-12-09 20:27:26] Extrair: OK - 5.125s - 20612 registros
+[2026-12-09 20:27:26] Transformar: 0 registros nulos ou inválidos removidos, 0 duplicados removidos
+[2026-12-09 20:27:26] Transformar: 324 meses gerados em stage.csv
+[2026-12-09 20:27:26] Transformar: OK - 0.044s - 20612 registros
+[2026-12-09 20:27:26] Carregar: 27 anos em output.csv, 324 meses em indicadores.db
+[2026-12-09 20:27:26] Carregar: OK - 0.009s - 351 registros
+[2026-12-09 20:28:10] Série dolar (1): 6765 registros
+[2026-12-09 20:28:14] Série euro (21619): 6761 registros
+[2026-12-09 20:28:15] Série selic (11): 6764 registros
+[2026-12-09 20:28:16] Série ipca (433): 322 registros
+[2026-12-09 20:28:16] Extrair: OK - 8.848s - 20612 registros
+[2026-12-09 20:28:16] Transformar: 0 registros nulos ou inválidos removidos, 0 duplicados removidos
+[2026-12-09 20:28:16] Transformar: 324 meses gerados em stage.csv
+[2026-12-09 20:28:16] Transformar: OK - 0.045s - 20612 registros
+[2026-12-09 20:28:16] Carregar: 27 anos em output.csv, 324 meses em indicadores.db
+[2026-12-09 20:28:16] Carregar: OK - 0.010s - 351 registros
+[2026-12-09 20:37:23] Série dolar (1): 6765 registros
+[2026-12-09 20:37:25] Série euro (21619): 6761 registros
+[2026-12-09 20:37:28] Série selic (11): 6764 registros
+[2026-12-09 20:37:29] Série ipca (433): 322 registros
+[2026-12-09 20:37:29] Extrair: OK - 7.333s - 20612 registros
+[2026-12-09 20:37:29] Transformar: 0 registros nulos ou inválidos removidos, 0 duplicados removidos
+[2026-12-09 20:37:29] Transformar: 324 meses gerados em stage.csv
+[2026-12-09 20:37:29] Transformar: OK - 0.047s - 20612 registros
+[2026-12-09 20:37:29] Carregar: 27 anos em output.csv, 324 meses em indicadores.db
+[2026-12-09 20:37:29] Carregar: OK - 0.009s - 351 registros
+[2026-12-09 20:41:34] Série dolar (1): 6765 registros
+[2026-12-09 20:41:40] Série euro (21619): 6761 registros
+[2026-12-09 20:41:41] Série selic (11): 6764 registros
+[2026-12-09 20:41:42] Série ipca (433): 322 registros
+[2026-12-09 20:41:42] Extrair: OK - 13.011s - 20612 registros
+[2026-12-09 20:41:43] Transformar: 0 registros nulos ou inválidos removidos, 0 duplicados removidos
+[2026-12-09 20:41:43] Transformar: 324 meses gerados em stage.csv
+[2026-12-09 20:41:43] Transformar: OK - 0.041s - 20612 registros
+[2026-12-09 20:41:43] Carregar: 27 anos em output.csv, 324 meses em indicadores.db
+[2026-12-09 20:41:43] Carregar: OK - 0.011s - 351 registros
+[2026-12-09 20:49:27] Série dolar (1): 6765 registros
+[2026-12-09 20:49:32] Série euro (21619): 6761 registros
+[2026-12-09 20:49:48] Série selic (11): 6764 registros
+[2026-12-09 20:49:49] Série ipca (433): 322 registros
+[2026-12-09 20:49:49] Extrair: OK - 32.214s - 20612 registros
+[2026-12-09 20:49:49] Transformar: 0 registros nulos ou inválidos removidos, 0 duplicados removidos
+[2026-12-09 20:49:49] Transformar: 324 meses gerados em stage.csv
+[2026-12-09 20:49:49] Transformar: OK - 0.052s - 20612 registros
+[2026-12-09 20:49:49] Carregar: 27 anos em output.csv, 324 meses em indicadores.db
+[2026-12-09 20:49:49] Carregar: OK - 0.010s - 351 registros
+[2026-12-09 20:58:21] Série dolar (1): 6765 registros
+[2026-12-09 20:58:27] Série euro (21619): 6761 registros
+[2026-12-09 20:58:29] Série selic (11): 6764 registros
+[2026-12-09 20:58:30] Série ipca (433): 322 registros
+[2026-12-09 20:58:30] Extrair: OK - 11.061s - 20612 registros
+[2026-12-09 20:58:30] Transformar: 0 registros nulos ou inválidos removidos, 0 duplicados removidos
+[2026-12-09 20:58:30] Transformar: 324 meses gerados em stage.csv
+[2026-12-09 20:58:30] Transformar: OK - 0.039s - 20612 registros
+[2026-12-09 20:58:30] Carregar: 27 anos em output.csv, 324 meses em indicadores.db
+[2026-12-09 20:58:30] Carregar: OK - 0.011s - 351 registros
